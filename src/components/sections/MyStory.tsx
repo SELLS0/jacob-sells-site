@@ -3,7 +3,7 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export function MyStory() {
   return (
-    <section id="story" className="mx-auto max-w-3xl px-6 py-28">
+    <section id="story" className="mx-auto max-w-3xl px-6 py-16 md:py-28">
       <Reveal>
         <h2 className="text-sm font-medium uppercase tracking-wide text-accent">
           {story.heading}

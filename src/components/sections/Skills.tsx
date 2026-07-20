@@ -11,7 +11,7 @@ function Pill({ label }: { label: string }) {
 
 export function Skills() {
   return (
-    <section className="mx-auto max-w-4xl px-6 py-28">
+    <section className="mx-auto max-w-4xl px-6 py-16 md:py-28">
       <Reveal>
         <h2 className="text-sm font-medium uppercase tracking-wide text-accent">
           Skills

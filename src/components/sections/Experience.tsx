@@ -10,7 +10,7 @@ export function Experience() {
 
   return (
     <section id="experience" className="border-t border-border bg-surface/60">
-      <div className="mx-auto max-w-3xl px-6 py-28">
+      <div className="mx-auto max-w-3xl px-6 py-16 md:py-28">
         <Reveal>
           <h2 className="text-sm font-medium uppercase tracking-wide text-accent">
             Experience

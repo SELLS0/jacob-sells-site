@@ -4,7 +4,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function WhatIDo() {
   return (
     <section className="border-t border-border bg-surface/60">
-      <div className="mx-auto max-w-6xl px-6 py-16">
+      <div className="mx-auto max-w-6xl px-6 py-10 md:py-16">
         <Reveal>
           <h2 className="text-sm font-medium uppercase tracking-wide text-accent">
             What I Do
